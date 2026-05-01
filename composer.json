@@ -1,0 +1,35 @@
+{
+    "name": "parasbisht/php-feature-manager",
+    "description": "Scope-aware feature flag library for PHP 7.1+. Zero dependencies, framework-agnostic, driver-based storage, tenant support, events, specifications, and test helpers.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["feature-flags", "feature-toggles", "flags", "saas", "tenant", "php"],
+    "authors": [
+        {
+            "name": "Paras Bisht",
+            "email": "paras.bisht@ucodesoft.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "FeatureManager\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FeatureManager\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        }
+    },
+    "minimum-stability": "stable"
+}
